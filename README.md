@@ -50,4 +50,4 @@ To ensure virtual pets and objects behave believably and do not walk or fly thro
 * **Work Areas (see `PLAN.md`):**
   * **Pet Behavior & AI:** NavMesh navigation, state machine (Idle, Run, Fetch), and animations
   * **VR Interaction & Physics:** Grabbing/throwing mechanics, collider setup, and environment/room scaling
-  * **Audio & Speech Recognition:** Meta Voice SDK integration (name call, *"Sit"*, *"Down"*) and 3D spatial audio[cite: 3, 4, 8, 9]
+  * **Audio & Speech Recognition:** Meta Voice SDK integration (name call, *"Sit"*, *"Down"*) and 3D spatial audio
