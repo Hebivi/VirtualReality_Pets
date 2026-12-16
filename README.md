@@ -1,7 +1,7 @@
 # 🐾 Virtual Reality Pets
 
 **VR Mini-Project (Group E – VR - Pets - 08)**  
-**Team:** Alena, Saharr, Laura
+**Team:** Alena Cicek, Saharr Malakan, Laura Grozdanic
 
 ---
 
@@ -51,3 +51,10 @@ To ensure virtual pets and objects behave believably and do not walk or fly thro
   * **Pet Behavior & AI:** NavMesh navigation, state machine (Idle, Run, Fetch), and animations
   * **VR Interaction & Physics:** Grabbing/throwing mechanics, collider setup, and environment/room scaling
   * **Audio & Speech Recognition:** Meta Voice SDK integration (name call, *"Sit"*, *"Down"*) and 3D spatial audio
+
+---
+
+## License & Third-Party Assets
+
+- **Project Code & Scenes:** Licensed under the [MIT License](LICENSE).
+- **Third-Party SDKs & Assets:** Imported packages (such as the Meta XR All-in-One SDK) and any external 3D models, textures, or audio files remain subject to their respective original licenses and are excluded from the MIT License.
