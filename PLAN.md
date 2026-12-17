@@ -42,6 +42,7 @@ Treffen an der Uni zum gemeinsamen Testen auf der Brille.
 **Person B – Hund finden (parallel)**
 1. Ein Hunde-Modell mit Rig und Animationen suchen (Asset Store, Sketchfab, Mixamo-kompatibel).
    Mindestens nötig: idle, walk/run, sit, lie down; nice-to-have: bark, pick-up.
+   ✅ Erledigt: 3 kostenlose Pakete verglichen, Entscheidung **3D Stylized Animated Dogs Kit** → [docs/hund-assets/VERGLEICH.md](docs/hund-assets/VERGLEICH.md)
 2. Nach dem Setup von A: Hund in die eigene Test-Szene, Animator mit den Zuständen anlegen.
 
 **Person C – Sprache & Streaming testen (parallel)**

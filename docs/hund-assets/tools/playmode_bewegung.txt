@@ -1,0 +1,32 @@
+00 | Dogs Kit – Schäferhund | Breathing [ID 0] | max. Knochenbewegung 5,2 cm
+00 | Dogs Kit – Corgi | Breathing [ID 0] | max. Knochenbewegung 2,2 cm
+00 | Animals FREE – Dog_001 | idle (Vert=0) | max. Knochenbewegung 44,5 cm
+00 | Cartoon Pack – Dog | A_CartoonAnimal-Dog_Idle | max. Knochenbewegung 31,9 cm
+01 | Dogs Kit – Schäferhund | WigglingTail [ID 1] | max. Knochenbewegung 18,0 cm
+01 | Dogs Kit – Corgi | WigglingTail [ID 1] | max. Knochenbewegung 8,5 cm
+01 | Animals FREE – Dog_001 | walk (Vert=1, State=0) | max. Knochenbewegung 34,2 cm
+01 | Cartoon Pack – Dog | A_CartoonAnimal-Dog_Run | max. Knochenbewegung 33,5 cm
+02 | Dogs Kit – Schäferhund | Walking01 [ID 2] | max. Knochenbewegung 24,3 cm
+02 | Dogs Kit – Corgi | Walking01 [ID 2] | max. Knochenbewegung 11,9 cm
+02 | Animals FREE – Dog_001 | run (Vert=1, State=1) | max. Knochenbewegung 40,8 cm
+02 | Cartoon Pack – Dog | A_CartoonAnimal-Dog_Idle | max. Knochenbewegung 31,7 cm
+03 | Dogs Kit – Schäferhund | Walking02 [ID 3] | max. Knochenbewegung 34,1 cm
+03 | Dogs Kit – Corgi | Walking02 [ID 3] | max. Knochenbewegung 20,9 cm
+03 | Animals FREE – Dog_001 | idle (Vert=0) | max. Knochenbewegung 35,7 cm
+03 | Cartoon Pack – Dog | A_CartoonAnimal-Dog_Run | max. Knochenbewegung 33,5 cm
+04 | Dogs Kit – Schäferhund | Running [ID 4] | max. Knochenbewegung 55,7 cm
+04 | Dogs Kit – Corgi | Running [ID 4] | max. Knochenbewegung 24,5 cm
+04 | Animals FREE – Dog_001 | walk (Vert=1, State=0) | max. Knochenbewegung 27,3 cm
+04 | Cartoon Pack – Dog | A_CartoonAnimal-Dog_Idle | max. Knochenbewegung 31,7 cm
+05 | Dogs Kit – Schäferhund | Eating (Start>Cycle) [ID 5] | max. Knochenbewegung 63,3 cm
+05 | Dogs Kit – Corgi | Eating (Start>Cycle) [ID 5] | max. Knochenbewegung 54,9 cm
+05 | Animals FREE – Dog_001 | run (Vert=1, State=1) | max. Knochenbewegung 40,1 cm
+05 | Cartoon Pack – Dog | A_CartoonAnimal-Dog_Run | max. Knochenbewegung 33,5 cm
+06 | Dogs Kit – Schäferhund | Angry (Start>Cycle) [ID 6] | max. Knochenbewegung 61,0 cm
+06 | Dogs Kit – Corgi | Angry (Start>Cycle) [ID 6] | max. Knochenbewegung 35,6 cm
+06 | Animals FREE – Dog_001 | idle (Vert=0) | max. Knochenbewegung 34,2 cm
+06 | Cartoon Pack – Dog | A_CartoonAnimal-Dog_Idle | max. Knochenbewegung 31,7 cm
+07 | Dogs Kit – Schäferhund | Sitting (Start>Cycle) [ID 7] | max. Knochenbewegung 36,1 cm
+07 | Dogs Kit – Corgi | Sitting (Start>Cycle) [ID 7] | max. Knochenbewegung 26,1 cm
+07 | Animals FREE – Dog_001 | walk (Vert=1, State=0) | max. Knochenbewegung 37,1 cm
+07 | Cartoon Pack – Dog | A_CartoonAnimal-Dog_Run | max. Knochenbewegung 33,4 cm
